@@ -1,8 +1,26 @@
 <!-- export-addons-octowow -->
-# Lueur - OctoWoW Forever
+# Lueur — OctoWoW Forever
 
-Sauvegarde personnelle. Les droits restent a leurs auteurs (voir les fichiers LICENSE / .toc).
+Fait briller filons, plantes, objets de quête et coffres quand on s'en approche.
 
-Installation : copier ces dossiers dans `_forever_\Interface\AddOns`
+## Utilisation
 
-- `Lueur`
+- `/lueur` : réglages
+
+## Installation
+
+1. Télécharger le dépôt (**Code → Download ZIP**) et le décompresser.
+2. Copier le dossier `Lueur` dans `_forever_\Interface\AddOns`.
+3. Relancer complètement le jeu.
+
+Client visé : OctoWoW Forever.
+
+## Crédits
+
+version 2.2.1
+
+## Licence
+
+Aucune licence fournie.
+
+Voir [CHANGELOG.md](CHANGELOG.md).
